@@ -2,7 +2,7 @@
 
 # Hi, I'm Pavlos Kokozidis 👋
 
-### Sr Associate Software Engineer · Thessaloniki, Greece
+### Software Engineer Cloud And AI· Thessaloniki, Greece
 
 Building enterprise software, learning cloud architecture, and documenting the journey in public.
 
